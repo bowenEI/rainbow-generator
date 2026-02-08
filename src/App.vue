@@ -6,11 +6,10 @@ const colorCount = ref(6);
 const saturation = ref(90);
 const lightness = ref(70);
 const hueBase = ref(0);
-const hueSize = ref(300);
+const hueSize = ref(360);
 
 type Theme = "light" | "dark";
-const theme = ref<Theme>("light");
-const themeLabel = computed(() => (theme.value === "dark" ? "Dark" : "Light"));
+const theme = ref<Theme>("dark");
 
 type DisplayFormat = "hex" | "rgb" | "hsluv" | "hsv" | "cmyk";
 const displayFormat = ref<DisplayFormat>("hex");
